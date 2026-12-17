@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="7" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="8">
+ <tileset firstgid="1" source="1.tsx" />
+ <layer id="1" name="Back" width="7" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="Back" />
+ <layer id="3" name="Buildings" width="7" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+1059,1060,1061,1062,1063,1064,1065,
+1084,1085,1086,1087,1088,1089,1090,
+1109,1110,1111,1112,1113,1114,1115,
+1134,1135,1136,1137,1138,1139,1140,
+1159,1160,1161,0,1163,1164,1165
+</data>
+ </layer>
+ <objectgroup id="4" name="Buildings">
+  <object id="7" name="TileData" x="48" y="128" width="16" height="16">
+   <properties>
+    <property name="Action" value="Warp 14 26 {{ModId}}_Govno" />
+   </properties>
+  </object>
+ </objectgroup>
+ <layer id="5" name="Front" width="7" height="10">
+  <data encoding="csv">
+0,935,936,937,938,0,0,
+0,960,961,962,963,964,0,
+984,985,986,987,988,989,990,
+1009,1010,1011,1012,1013,1014,1015,
+1034,1035,1036,1037,1038,1039,1040,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="6" name="Front" />
+</map>

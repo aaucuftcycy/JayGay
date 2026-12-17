@@ -1,0 +1,57 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Forest",
+      "FromFile": "assets/HouseExterior.tmx",
+      "ToArea": {
+        "X": 67,
+        "Y": 38,
+        "Width": 7,
+        "Height": 10
+      },
+      "PatchMode": "Overlay",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 70,
+            "Y": 46
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "Warp 14 26 {{ModId}}_Govno"
+          }
+        }
+      ]
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "Entries": {
+        "{{ModId}}_Govno": {
+          "DisplayName": "Дом",
+          "DefaultArrivalTile": {
+            "X": 14,
+            "Y": 26
+          },
+          "CreateOnLoad": {
+            "MapPath": "Maps/{{ModId}}_Govno"
+          }
+        }
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Maps/{{ModId}}_Govno",
+      "FromFile": "assets/Govno.tmx"
+    },
+    {
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_Govno",
+      "AddWarps": [
+        "14 27 Forest 70 47"
+      ]
+    }
+  ]
+}
